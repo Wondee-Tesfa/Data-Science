@@ -1,0 +1,67 @@
+{
+    "model_name": "Random_Forest",
+    "metrics": {
+        "accuracy": 0.93,
+        "macro_recall": 0.9263736263736264,
+        "weighted_f1": 0.9302216399170216,
+        "roc_auc_score": 0.9828043956043958
+    },
+    "feature_names": [
+        "age",
+        "sex",
+        "chest_pain_type",
+        "resting_blood_pressure",
+        "cholesterol",
+        "fasting_blood_sugar",
+        "rest_ecg",
+        "max_heart_rate",
+        "exercise_induced_angina",
+        "st_depression",
+        "st_slope",
+        "num_major_vessels",
+        "thalassemia_type",
+        "bmi",
+        "smoking_status",
+        "age_category",
+        "chol_age_ratio",
+        "hr_reserve"
+    ],
+    "stats": {
+        "age": -0.0027620208941956,
+        "sex": 0.925438081972185,
+        "chest_pain_type": -0.4350668464862186,
+        "resting_blood_pressure": -0.0608390401283354,
+        "cholesterol": 0.0079642236673722,
+        "fasting_blood_sugar": 0.9379228369755694,
+        "rest_ecg": 0.0101171088476163,
+        "max_heart_rate": -0.0446844297640955,
+        "exercise_induced_angina": -0.9266801279187732,
+        "st_depression": -0.0271326834119831,
+        "st_slope": 0.0073819633628528,
+        "num_major_vessels": -0.4520002038875614,
+        "thalassemia_type": 0.3504511178160132,
+        "bmi": -0.0242789089749764,
+        "smoking_status": 0.9304147686870864
+    },
+    "fairness_audit": {
+        "male_recall": 0.9340659340659341,
+        "female_recall": 0.8928571428571429
+    },
+    "feature_importance": [
+        0.3592734176814947,
+        0.005685213237463869,
+        0.017841827903721453,
+        0.15855483121409938,
+        0.027329407597686917,
+        0.005783896272536554,
+        0.010716660521641844,
+        0.27064745982795535,
+        0.005045844956702643,
+        0.023689555488509415,
+        0.0098952184613606,
+        0.014004439134769186,
+        0.011756025364363844,
+        0.03621658551975085,
+        0.04355961681794348
+    ]
+}

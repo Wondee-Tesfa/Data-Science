@@ -1,0 +1,2 @@
+2026-05-08 12:03:35,479 - INFO - Diagnostic Run: Prob=0.1622, Prediction=0
+2026-05-08 12:03:35,497 - ERROR - SHAP generation failed: The passed model is not callable and cannot be analyzed directly with the given masker! Model: SVC(probability=True, random_state=42)

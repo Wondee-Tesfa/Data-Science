@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heart_disease_predictor"
+version = "0.1.0"
+description = "Heart disease prediction package for the project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.4.2",
+    "pandas>=3.0.1",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "matplotlib>=3.10.8",
+    "seaborn>=0.13.2",
+    "streamlit>=1.56.0",
+    "imbalanced-learn>=0.14.1",
+    "joblib>=1.5.3",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

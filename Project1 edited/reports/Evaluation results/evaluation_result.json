@@ -1,0 +1,16 @@
+{
+    "metrics": {
+        "accuracy": 0.942,
+        "precision": 0.95,
+        "recall": 0.93,
+        "f1_score": 0.94,
+        "roc_auc": 0.97
+    },
+    "confusion_matrix": {
+        "tn": 232,
+        "fp": 12,
+        "fn": 22,
+        "tp": 234
+    },
+    "notes": "Test set performance for the deployed Random Forest model."
+}
